@@ -19,3 +19,4 @@ python-dotenv>=1.2.4,<2
 # Testing and code quality
 pytest>=9.2.0,<10
 ruff>=0.14,<1
+tensorflow
